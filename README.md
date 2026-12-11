@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**DishaMaheshwari/DishaMaheshwari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Disha Maheshwari
 
-Here are some ideas to get you started:
+ML engineer building LLM and agent systems that run in production —
+and proving they work with evaluation suites, not demos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Now building** · **FilingAgent** — an agentic research analyst over
+SEC filings. Routes between Text2SQL, hybrid retrieval and comparison
+tools; evaluated against a 50-question suite with a CI regression gate.
+_In progress — shipping 25th Dec 2026._
+
+**Also** · [**Daily-Briefing**]([link](https://github.com/DishaMaheshwari/Daily-Briefing)) — automated news newsletter,
+generated and emailed unattended every evening.
+
+**Before that** · 4 years as a data scientist: anomaly detection and
+fault classification on industrial sensor data at scale.
+
+**Stack** · Python · FastAPI · LangGraph · RAG · Postgres/pgvector ·
+Docker · GitHub Actions · AWS
+
+[LinkedIn](link) · [Email](mailto:...)
