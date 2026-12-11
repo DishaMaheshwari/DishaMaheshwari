@@ -10,7 +10,7 @@ SEC filings. Routes between Text2SQL, hybrid retrieval and comparison
 tools; evaluated against a 50-question suite with a CI regression gate.
 _In progress — shipping 25th Dec 2026._
 
-**Also** · [**Daily-Briefing**]([link](https://github.com/DishaMaheshwari/Daily-Briefing)) — automated news newsletter,
+**Also** · [**Daily-Briefing**](https://github.com/DishaMaheshwari/Daily-Briefing) — automated news newsletter,
 generated and emailed unattended every evening.
 
 **Before that** · 4 years as a data scientist: anomaly detection and
@@ -19,4 +19,4 @@ fault classification on industrial sensor data at scale.
 **Stack** · Python · FastAPI · LangGraph · RAG · Postgres/pgvector ·
 Docker · GitHub Actions · AWS
 
-[LinkedIn](link) · [Email](mailto:...)
+[LinkedIn](https://www.linkedin.com/in/disha-maheshwari-866b621a6/) · [Email](mailto:disha29maheshwari@gmail.com)
